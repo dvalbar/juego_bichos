@@ -1,0 +1,1 @@
+// Representa a un único bicho volador. Cada bicho conoce el juego al que pertenece para poder avisarle.
