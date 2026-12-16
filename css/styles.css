@@ -1,1 +1,31 @@
 /*Estilos*/
+html {
+    min-height: 100%;
+    background-color: #111a2b;
+    background-image: url('../assets/img/fondo_juego.png');
+    background-repeat: repeat-x;
+    background-size: auto 100vh;
+    image-rendering: pixelated;
+    animation: moverFondo 60s linear infinite;
+}
+
+html,
+body,
+button {
+    /* cursor: crosshair; */
+    cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32' shape-rendering='crispEdges'%3E%3Cpath fill='%23ff3b3b' d='M10 4h12v2H10zM10 26h12v2H10zM4 10h2v12H4zM26 10h2v12h-2zM6 6h4v4H6zM22 6h4v4h-4zM6 22h4v4H6zM22 22h4v4h-4zM15 0h2v12h-2zM15 20h2v12h-2zM0 15h12v2H0zM20 15h12v2H20zM15 15h2v2h-2z'/%3E%3C/svg%3E") 16 16, crosshair;
+}
+
+body {
+    color: white;
+}
+
+@keyframes moverFondo {
+    from {
+        background-position: 0 0;
+    }
+
+    to {
+        background-position: -355.5556vh 0;
+    }
+}
