@@ -7,20 +7,31 @@
     <title>Juego Bichos</title>
     <link rel="stylesheet" href="./css/styles.css">
     <script type="module" src="./js/main.js"></script>
+    <link rel="icon" type="image/png" href="./assets/img/bicho_1.png">
 </head>
 
 <body>
-    <div class="marcador">
-        <h1>Puntuación: <span id="puntuacion">0</span></h1>
-    </div>
+    <header>
+        <div class="marcador">
+            <h1>Puntuación: <span id="lPuntos">0</span></h1>
+            <p>Nivel: <span id="lNivel">0</span></p>
+            <p>Bichos vivos: <span id="lVivos">0</span></p>
+            <p id="lMensaje"></p>
+        </div>
+    </header>
 
-    <div class="niveles">
-        <button id="lv1">Nivel 1</button>
-        <button id="lv2">Nivel 2</button>
-        <button id="lv3">Nivel 3</button>
-        <button id="lv4">Nivel 4</button>
-        <button id="lv5">Nivel 5</button>
-    </div>
+    <section id="bichos">
+    </section>
+
+    <footer>
+        <div class="niveles">
+            <button id="lv1">Nivel 1</button>
+            <button id="lv2">Nivel 2</button>
+            <button id="lv3">Nivel 3</button>
+            <button id="lv4">Nivel 4</button>
+            <button id="lv5">Nivel 5</button>
+        </div>
+    </footer>
 </body>
 
 </html>
